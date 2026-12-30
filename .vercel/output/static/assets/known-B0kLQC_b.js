@@ -1,0 +1,1 @@
+var e=[],t=[],n=5e3,r=`A high score means fewer risks were detected in the data we could read. It is not a guarantee of safety, legitimacy, or future value.`;export{r as i,t as n,n as r,e as t};
